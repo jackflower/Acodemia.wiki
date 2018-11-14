@@ -1,4 +1,5 @@
 # Dokumentacja
 
 
-[Dokumentacja](https://jackflower.github.io/Acodemia/index.html)
+[Dokumentacja](https://github.com/jackflower/Acodemia/blob/master/docs/index.html)
+              
